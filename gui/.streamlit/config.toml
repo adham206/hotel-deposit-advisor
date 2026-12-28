@@ -1,0 +1,8 @@
+# Skip the first-run email question, and keep the app on this computer only
+[server]
+address = "localhost"
+port = 8501
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false

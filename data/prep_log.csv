@@ -1,0 +1,20 @@
+problem,action,records
+guests: exact duplicate rows,dropped,4
+bookings: exact duplicate rows,dropped,6
+extras: same add-on listed twice for a booking,dropped,5
+loyalty_tier: 'gold' vs 'Gold',unified to 'Gold',7
+hotel: 'city' / 'City Hotel' vs 'City',unified to 'City',9
+booking_channel: 'OTA' abbreviation,renamed to 'Online travel agency',12
+extra: 'airport Transfer' vs 'Airport transfer',unified,10
+arrival_date: stored as DD/MM/YYYY,parsed with the explicit format,5
+arrival date before booking date (impossible lead time),dropped: dates cannot be trusted,3
+"adr_egp: negative, zero or 999,900 (typo / placeholder)","set to missing, then filled with the median ADR of the same hotel and room type",3
+adults = 0 (a booking needs at least one adult),set to 1,2
+children missing,filled with 0 (most common value),8
+booking_channel missing,kept as its own category 'Unknown',6
+age = 130 (impossible),set to missing,1
+age missing,filled with the median age,7
+country_region missing,kept as its own category 'Unknown',5
+is_cancelled = 0 but status is Canceled,target rebuilt from reservation_status (No-Show counts as cancelled),4
+bookings whose guest_id is not in guests.csv,kept; guest fields set to 'Unknown' / median,2
+add-ons whose booking_id is not in bookings (or was dropped),ignored,8

@@ -1,0 +1,1155 @@
+guest_id,country_region,age,customer_type,loyalty_tier,registration_date
+G0001,Egypt,39,Transient,Standard,2023-10-07
+G0002,Egypt,31,Transient,Standard,2021-01-16
+G0003,Asia,33,Group,Standard,2021-11-12
+G0004,Other,27,Transient,Standard,2023-03-23
+G0005,Europe,20,Transient,Standard,2022-08-31
+G0006,Europe,34,Transient,Standard,2023-12-25
+G0007,Egypt,40,Corporate,Silver,2022-06-12
+G0008,Egypt,27,Transient,Standard,2023-09-25
+G0009,Europe,42,Contract,Gold,2022-05-26
+G0010,Europe,43,Transient,Silver,2022-09-29
+G0011,Other Arab,49,Corporate,Standard,2024-02-17
+G0012,Asia,43,Transient,Standard,2023-05-07
+G0013,Egypt,27,Transient,Standard,2022-11-03
+G0014,Egypt,37,Corporate,Silver,2023-03-18
+G0015,Asia,26,Transient,Silver,2021-08-02
+G0016,Other Arab,54,Contract,Standard,2022-03-02
+G0017,Other,58,Corporate,Gold,2023-02-10
+G0018,Asia,26,Transient,Gold,2022-01-12
+G0019,Egypt,39,Transient,Gold,2024-01-18
+G0020,Egypt,22,Transient,Standard,2023-10-06
+G0021,Egypt,51,Corporate,Standard,2023-12-13
+G0022,Egypt,36,Transient,Silver,2024-04-16
+G0023,Egypt,37,Transient,Standard,2024-01-21
+G0024,Egypt,31,Transient,Silver,2024-02-24
+G0025,Other Arab,39,Transient,Silver,2021-02-01
+G0026,Europe,39,Transient,Gold,2022-07-22
+G0027,Egypt,32,Transient,Silver,2022-07-20
+G0028,Other Arab,60,Transient,Standard,2022-03-20
+G0029,Europe,42,Corporate,Standard,2022-01-23
+G0030,Egypt,28,Transient,Silver,2024-02-26
+G0031,Europe,48,Transient,Standard,2021-03-29
+G0032,Other Arab,37,Contract,Silver,2023-08-04
+G0033,Egypt,35,Corporate,Gold,2024-10-01
+G0034,Egypt,33,Transient,Silver,2022-09-22
+G0035,Other Arab,39,Transient,Gold,2022-03-12
+G0036,Other Arab,26,Transient,Standard,2021-02-09
+G0037,Other Arab,53,Transient,Silver,2021-01-06
+G0038,Other,37,Group,Gold,2023-11-25
+G0039,Egypt,39,Corporate,Standard,2022-06-06
+G0040,Asia,41,Transient,Silver,2023-05-28
+G0041,Egypt,33,Corporate,Standard,2022-09-20
+G0042,Egypt,26,Transient,Standard,2022-11-19
+G0043,Asia,40,Transient,Gold,2022-08-23
+G0044,Egypt,37,Corporate,Standard,2024-03-24
+G0045,Egypt,29,Transient,Silver,2021-09-29
+G0046,Asia,38,Transient,Standard,2021-01-07
+G0047,Egypt,49,Transient,Standard,2021-07-09
+G0048,Other,53,Corporate,Gold,2022-12-26
+G0049,Egypt,53,Transient,Standard,2022-03-25
+G0050,Europe,40,Transient,Gold,2024-01-06
+G0051,Asia,31,Transient,Standard,2021-10-27
+G0052,Egypt,40,Corporate,Standard,2022-02-14
+G0053,Asia,42,Transient,Standard,2024-02-20
+G0054,Europe,33,Group,Standard,2022-04-03
+G0055,Other Arab,30,Transient,Standard,2024-02-27
+G0056,Egypt,40,Corporate,Standard,2022-08-16
+G0057,Europe,25,Transient,Gold,2024-03-13
+G0058,Egypt,19,Transient,Standard,2024-02-07
+G0059,Europe,27,Transient,Silver,2024-07-14
+G0060,Other Arab,36,Corporate,Standard,2021-12-27
+G0061,Other,25,Transient,Standard,2022-08-07
+G0062,Asia,60,Transient,Standard,2021-09-23
+G0063,Other Arab,45,Group,Silver,2022-10-17
+G0064,Egypt,27,Transient,Standard,2021-11-21
+G0065,Asia,44,Corporate,Standard,2024-09-03
+G0066,Europe,35,Corporate,Standard,2021-06-30
+G0067,Egypt,36,Transient,Silver,2024-07-07
+G0068,Egypt,28,Transient,Standard,2022-08-20
+G0069,Egypt,33,Transient,Standard,2021-12-27
+G0070,Asia,42,Corporate,Gold,2021-10-05
+G0071,Egypt,31,Transient,Standard,2024-07-15
+G0072,Other Arab,22,Corporate,Silver,2023-11-13
+G0073,Asia,34,Contract,Standard,2023-05-04
+G0074,Europe,43,Corporate,Standard,2024-10-08
+G0075,Europe,31,Transient,Standard,2024-04-06
+G0076,Europe,32,Transient,Standard,2022-02-02
+G0077,Other Arab,34,Group,Silver,2024-06-17
+G0078,Egypt,30,Transient,Gold,2022-08-18
+G0079,Europe,33,Transient,Standard,2021-05-05
+G0080,Other,29,Transient,Standard,2022-09-26
+G0081,Other Arab,32,Transient,Standard,2024-05-09
+G0082,Egypt,31,Transient,Standard,2022-04-04
+G0083,Egypt,22,Transient,Gold,2024-06-04
+G0084,Egypt,38,Transient,Gold,2024-09-28
+G0085,Egypt,28,Transient,Gold,2024-06-28
+G0086,Egypt,45,Transient,Gold,2022-08-18
+G0087,Egypt,34,Transient,Gold,2024-10-06
+G0088,Europe,27,Transient,Silver,2023-02-26
+G0089,Other Arab,45,Corporate,Gold,2021-09-01
+G0090,Asia,46,Corporate,Silver,2024-02-28
+G0091,Egypt,49,Corporate,Silver,2022-06-01
+G0092,Asia,49,Contract,Silver,2024-09-19
+G0093,Asia,22,Transient,Standard,2022-08-03
+G0094,Other Arab,18,Transient,Standard,2021-12-01
+G0095,Asia,51,Transient,Silver,2021-11-07
+G0096,Asia,42,Corporate,Standard,2022-12-06
+G0097,Europe,28,Corporate,Gold,2023-03-14
+G0098,Egypt,35,Transient,Standard,2024-10-09
+G0099,Egypt,49,Transient,Standard,2023-08-27
+G0100,Europe,33,Transient,Silver,2023-03-30
+G0101,Europe,34,Transient,Standard,2021-06-09
+G0102,Egypt,18,Transient,Silver,2021-01-27
+G0103,Egypt,29,Transient,Standard,2024-10-19
+G0104,Asia,,Transient,Silver,2024-09-18
+G0105,Egypt,31,Transient,Gold,2021-02-28
+G0106,Europe,48,Corporate,Standard,2023-09-23
+G0107,Other Arab,31,Transient,Standard,2021-11-16
+G0108,Other Arab,32,Transient,Standard,2021-05-07
+G0109,Europe,34,Transient,Standard,2021-07-18
+G0110,Asia,45,Corporate,Silver,2024-10-11
+G0111,Egypt,43,Transient,Standard,2022-02-24
+G0112,Europe,28,Transient,Standard,2023-06-15
+G0113,Other Arab,53,Group,Standard,2021-09-08
+G0114,Asia,47,Contract,Silver,2024-01-22
+G0115,Asia,18,Corporate,Standard,2024-02-04
+G0116,Europe,34,Transient,Standard,2022-11-03
+G0117,Europe,35,Transient,Standard,2021-02-12
+G0118,Egypt,30,Corporate,Standard,2023-06-01
+G0119,Asia,48,Contract,Gold,2021-06-19
+G0120,Egypt,26,Transient,Silver,2021-04-15
+G0121,Asia,50,Corporate,Silver,2022-03-06
+G0122,Asia,45,Corporate,Gold,2024-02-28
+G0123,Egypt,39,Transient,Gold,2022-03-09
+G0124,Europe,45,Corporate,Standard,2021-03-26
+G0125,Asia,31,Transient,Silver,2023-08-13
+G0126,Egypt,35,Transient,Standard,2021-06-11
+G0127,Europe,25,Transient,Silver,2024-01-15
+G0128,Other Arab,24,Transient,Standard,2023-09-11
+G0129,Asia,26,Transient,Standard,2022-03-22
+G0130,Egypt,32,Transient,Standard,2021-09-06
+G0131,Egypt,51,Transient,Standard,2023-05-18
+G0132,Egypt,32,Transient,Silver,2023-08-05
+G0133,Europe,18,Transient,Standard,2023-05-31
+G0134,Other Arab,34,Transient,Standard,2023-11-05
+G0135,Europe,41,Corporate,Standard,2024-06-21
+G0136,Egypt,36,Transient,Standard,2023-10-04
+G0137,Other Arab,38,Transient,Standard,2022-08-20
+G0138,Europe,38,Transient,Standard,2024-03-21
+G0139,Asia,35,Transient,Standard,2021-04-07
+G0140,Egypt,30,Transient,Standard,2021-02-20
+G0141,Egypt,34,Corporate,Standard,2021-06-03
+G0142,Asia,55,Corporate,Standard,2021-08-29
+G0143,Egypt,52,Corporate,Standard,2023-01-23
+G0144,Other Arab,52,Transient,Gold,2021-04-20
+G0145,Europe,34,Transient,Standard,2022-01-08
+G0146,Asia,45,Corporate,Standard,2024-09-17
+G0147,Europe,21,Transient,Silver,2022-09-17
+G0148,Europe,18,Transient,Standard,2023-02-15
+G0149,Other,35,Corporate,Standard,2023-08-27
+G0150,Europe,18,Transient,Silver,2023-08-17
+G0151,Egypt,26,Transient,Standard,2021-04-27
+G0152,Europe,29,Transient,Silver,2021-04-21
+G0153,Other Arab,23,Transient,Silver,2023-12-23
+G0154,Egypt,29,Transient,Gold,2021-09-17
+G0155,Europe,56,Corporate,Standard,2022-06-15
+G0156,Europe,35,Transient,Gold,2023-07-26
+G0157,Europe,57,Corporate,Standard,2022-05-26
+G0158,Egypt,33,Transient,Silver,2023-01-10
+G0159,Europe,30,Transient,Standard,2024-09-18
+G0160,Egypt,39,Transient,Gold,2021-09-01
+G0161,Asia,32,Transient,Silver,2021-05-07
+G0162,Other,33,Transient,Standard,2021-02-14
+G0163,Asia,34,Transient,Standard,2022-04-16
+G0164,Europe,37,Transient,Standard,2023-03-02
+G0165,Egypt,37,Transient,Standard,2023-07-09
+G0166,Egypt,44,Transient,Standard,2023-05-08
+G0167,Egypt,19,Transient,Silver,2023-08-18
+G0168,Other,35,Transient,Standard,2022-01-26
+G0169,Other,29,Transient,Silver,2023-03-05
+G0170,Egypt,18,Transient,Gold,2023-12-21
+G0171,Europe,54,Group,Silver,2022-11-14
+G0172,Egypt,54,Corporate,Standard,2024-02-10
+G0173,Europe,27,Transient,Standard,2021-06-13
+G0174,Egypt,35,Corporate,Gold,2024-03-09
+G0175,Egypt,33,Transient,Standard,2023-02-24
+G0176,Europe,34,Corporate,Silver,2021-09-17
+G0177,Other Arab,41,Transient,Standard,2024-09-03
+G0178,Asia,28,Transient,Standard,2021-10-26
+G0179,Egypt,48,Contract,Standard,2021-08-23
+G0180,Egypt,42,Transient,Standard,2021-01-07
+G0181,Europe,31,Corporate,Standard,2023-02-11
+G0182,Asia,42,Corporate,Silver,2023-03-04
+G0183,Europe,33,Transient,gold,2024-01-16
+G0184,Asia,38,Group,Standard,2023-02-22
+G0185,Egypt,29,Transient,Gold,2023-12-23
+G0186,Europe,21,Transient,Silver,2023-05-21
+G0187,Other Arab,41,Transient,Standard,2022-11-16
+G0188,Asia,40,Transient,Standard,2024-03-08
+G0189,Other,19,Transient,Standard,2021-07-14
+G0190,Other Arab,34,Transient,Standard,2022-09-29
+G0191,Egypt,43,Corporate,Standard,2023-01-11
+G0192,Egypt,18,Transient,Standard,2023-07-18
+G0193,Asia,41,Corporate,Silver,2021-05-02
+G0194,,23,Transient,Standard,2024-10-10
+G0195,Egypt,50,Transient,Standard,2024-01-19
+G0196,Other Arab,32,Transient,Standard,2021-10-14
+G0197,Europe,41,Transient,Standard,2021-09-17
+G0198,Asia,33,Transient,Standard,2022-03-04
+G0199,Asia,49,Transient,Silver,2022-10-23
+G0200,Egypt,42,Transient,Standard,2023-08-22
+G0201,Egypt,29,Transient,Gold,2022-05-04
+G0202,Other Arab,48,Contract,Standard,2021-11-22
+G0203,Egypt,28,Transient,Standard,2024-01-06
+G0204,Egypt,53,Transient,Gold,2022-05-10
+G0205,Asia,36,Transient,Standard,2023-03-24
+G0206,Egypt,47,Transient,Gold,2024-06-02
+G0207,Europe,50,Transient,Standard,2023-10-31
+G0208,Egypt,28,Transient,Standard,2021-05-24
+G0209,Europe,36,Corporate,Standard,2024-06-01
+G0210,Egypt,18,Transient,Silver,2021-06-15
+G0211,Other Arab,62,Transient,Standard,2024-07-12
+G0212,Egypt,18,Transient,Silver,2023-06-14
+G0213,Egypt,38,Transient,Silver,2023-02-13
+G0214,Other,37,Transient,Standard,2023-01-08
+G0215,Egypt,18,Transient,Gold,2021-05-01
+G0216,Egypt,30,Corporate,Standard,2023-05-26
+G0217,Egypt,37,Corporate,Standard,2023-06-02
+G0218,Egypt,41,Transient,Gold,2023-04-17
+G0219,Europe,38,Transient,Silver,2021-08-30
+G0220,Europe,23,Transient,Standard,2023-01-17
+G0221,Europe,27,Transient,Silver,2024-10-07
+G0222,Other Arab,52,Transient,Standard,2021-01-13
+G0223,Europe,38,Transient,Standard,2023-07-23
+G0224,Asia,39,Transient,Standard,2022-10-15
+G0225,Asia,32,Contract,Gold,2022-11-05
+G0226,Egypt,34,Group,Standard,2024-10-03
+G0227,Europe,18,Transient,Standard,2023-05-01
+G0228,Europe,32,Corporate,Standard,2022-03-22
+G0229,Asia,41,Transient,Standard,2022-12-10
+G0230,Europe,39,Transient,Silver,2021-08-24
+G0231,Europe,37,Transient,Standard,2024-07-29
+G0232,Asia,51,Corporate,Standard,2021-08-15
+G0233,Other Arab,19,Transient,Gold,2023-10-31
+G0234,Asia,44,Transient,Silver,2024-09-12
+G0235,Asia,41,Corporate,Standard,2023-01-22
+G0236,Europe,31,Contract,Silver,2023-01-29
+G0237,Other Arab,47,Transient,Standard,2024-04-07
+G0238,Egypt,45,Corporate,Silver,2023-12-11
+G0239,Egypt,31,Transient,gold,2021-05-11
+G0240,Europe,30,Transient,Standard,2023-10-13
+G0241,Europe,30,Transient,Standard,2024-05-31
+G0242,Europe,44,Corporate,Standard,2023-11-08
+G0243,Egypt,34,Corporate,Silver,2021-07-19
+G0244,Other Arab,24,Transient,Silver,2021-08-30
+G0245,Other Arab,35,Corporate,Silver,2022-09-11
+G0246,Egypt,39,Transient,Gold,2021-12-11
+G0247,Europe,49,Contract,Gold,2023-01-01
+G0248,Asia,37,Corporate,Standard,2021-07-15
+G0249,Europe,35,Corporate,Silver,2022-12-10
+G0250,Asia,27,Transient,Standard,2021-10-13
+G0251,Europe,36,Transient,Silver,2024-06-10
+G0252,Europe,42,Transient,Standard,2022-11-27
+G0253,Egypt,18,Transient,Silver,2024-08-21
+G0254,Other Arab,31,Transient,Silver,2021-06-23
+G0255,Egypt,34,Transient,Standard,2023-02-28
+G0256,Asia,21,Transient,Standard,2021-08-05
+G0257,Other Arab,29,Transient,Standard,2022-09-02
+G0258,Other Arab,41,Corporate,Gold,2023-01-18
+G0259,Europe,47,Corporate,Standard,2022-10-10
+G0260,Europe,34,Transient,Silver,2022-05-28
+G0261,Asia,51,Contract,Standard,2021-08-20
+G0262,Egypt,30,Transient,Standard,2022-11-08
+G0263,Egypt,27,Transient,Standard,2023-10-27
+G0264,Egypt,24,Transient,Gold,2024-07-05
+G0265,Other,46,Transient,Silver,2023-07-30
+G0266,Egypt,37,Transient,Standard,2021-11-22
+G0267,Europe,22,Transient,Standard,2022-08-25
+G0268,Other Arab,40,Transient,Silver,2023-11-29
+G0269,Asia,33,Transient,Standard,2024-04-18
+G0270,Asia,34,Transient,Standard,2021-06-27
+G0271,Other Arab,35,Transient,Gold,2023-08-27
+G0272,Egypt,26,Corporate,Standard,2021-12-01
+G0273,Asia,18,Transient,Gold,2021-09-16
+G0274,Asia,49,Contract,Standard,2023-03-18
+G0275,Egypt,42,Transient,Standard,2023-12-01
+G0276,Other,41,Transient,Standard,2021-01-06
+G0277,Asia,40,Transient,Standard,2022-08-14
+G0278,Egypt,25,Transient,Gold,2022-01-22
+G0279,Europe,28,Transient,Silver,2021-04-12
+G0280,Egypt,21,Transient,Silver,2024-02-27
+G0281,Asia,20,Group,Standard,2021-02-17
+G0282,Egypt,40,Transient,Gold,2024-09-02
+G0283,Europe,18,Transient,Gold,2022-02-01
+G0284,Egypt,42,Transient,Gold,2023-09-08
+G0285,Europe,26,Transient,Standard,2022-05-13
+G0286,Asia,45,Corporate,Silver,2023-10-31
+G0287,Egypt,36,Transient,Standard,2024-03-03
+G0288,Europe,39,Corporate,Standard,2022-04-04
+G0289,Egypt,52,Corporate,Standard,2022-03-27
+G0290,Europe,40,Transient,Silver,2022-06-09
+G0291,Other Arab,29,Transient,Gold,2023-03-29
+G0292,Other,49,Transient,Silver,2022-03-07
+G0293,Egypt,26,Transient,Gold,2021-12-17
+G0294,Egypt,35,Transient,Standard,2024-01-23
+G0295,Other Arab,26,Transient,Silver,2023-10-23
+G0296,Other Arab,44,Transient,Gold,2023-07-01
+G0297,Other,30,Transient,Standard,2023-05-06
+G0298,Asia,35,Corporate,Gold,2024-07-22
+G0299,Other Arab,31,Transient,Gold,2023-11-08
+G0300,Europe,45,Transient,Standard,2023-06-08
+G0301,Egypt,32,Group,Standard,2022-12-21
+G0302,Europe,22,Transient,Standard,2021-06-03
+G0303,Asia,28,Transient,Standard,2022-01-04
+G0304,Europe,37,Transient,Silver,2021-10-20
+G0305,Egypt,26,Corporate,Standard,2021-12-30
+G0306,Asia,36,Transient,Silver,2021-06-26
+G0307,Other Arab,54,Transient,Standard,2021-06-05
+G0308,Europe,27,Transient,Standard,2023-03-05
+G0309,Egypt,36,Transient,Standard,2021-07-21
+G0310,Europe,18,Transient,Standard,2021-05-19
+G0311,Egypt,33,Transient,Silver,2021-06-12
+G0312,Europe,38,Transient,Standard,2022-09-07
+G0313,Other Arab,43,Transient,Standard,2022-12-14
+G0314,Europe,42,Transient,Standard,2024-01-26
+G0315,Other,28,Transient,Standard,2024-06-28
+G0316,Asia,24,Transient,Silver,2022-08-07
+G0317,Egypt,36,Transient,Standard,2022-11-07
+G0318,Asia,22,Transient,Standard,2023-10-04
+G0319,Europe,48,Contract,Standard,2021-12-23
+G0320,Other Arab,45,Group,Silver,2024-07-26
+G0321,Europe,47,Transient,Standard,2021-11-02
+G0322,Asia,40,Corporate,Silver,2021-10-05
+G0323,Egypt,30,Corporate,Silver,2021-02-02
+G0324,Other Arab,22,Transient,Standard,2024-09-11
+G0325,Egypt,44,Transient,Standard,2024-05-28
+G0326,Europe,45,Corporate,Silver,2023-02-12
+G0327,Europe,25,Transient,Standard,2022-08-27
+G0328,Egypt,27,Transient,Standard,2024-05-27
+G0329,Egypt,36,Transient,Standard,2021-03-23
+G0330,Other,50,Corporate,Silver,2021-09-12
+G0331,Egypt,32,Transient,Standard,2023-03-07
+G0332,Egypt,32,Transient,Gold,2021-01-27
+G0333,Other Arab,45,Transient,Silver,2021-04-23
+G0334,Other Arab,27,Transient,Silver,2023-12-22
+G0335,Egypt,46,Transient,Silver,2021-12-02
+G0336,Egypt,20,Transient,Standard,2024-09-27
+G0337,Egypt,19,Transient,Silver,2023-07-08
+G0338,Egypt,30,Transient,Standard,2023-09-23
+G0339,Asia,22,Corporate,Silver,2023-01-17
+G0340,Other Arab,20,Transient,Standard,2021-08-01
+G0341,Egypt,36,Transient,Gold,2021-10-28
+G0342,Europe,27,Transient,Silver,2023-07-05
+G0343,Asia,37,Contract,Standard,2022-05-24
+G0344,Europe,18,Transient,Silver,2023-06-14
+G0345,Egypt,35,Corporate,Standard,2024-09-25
+G0346,Asia,47,Corporate,Standard,2021-06-20
+G0347,Egypt,34,Transient,Standard,2021-03-08
+G0348,Egypt,38,Transient,Standard,2022-04-14
+G0349,Egypt,40,Transient,Standard,2021-01-23
+G0350,Europe,32,Transient,Standard,2021-01-29
+G0351,Egypt,37,Transient,Standard,2021-12-21
+G0352,Asia,28,Transient,Standard,2023-03-17
+G0353,Other,39,Transient,Standard,2021-12-10
+G0354,Other Arab,36,Corporate,Gold,2022-12-19
+G0355,Other Arab,25,Transient,Silver,2024-05-05
+G0356,Asia,45,Transient,Silver,2024-02-02
+G0357,Europe,34,Transient,Standard,2022-12-13
+G0358,Egypt,28,Transient,Standard,2022-05-25
+G0359,Asia,20,Transient,Silver,2022-10-18
+G0360,Egypt,37,Transient,Silver,2023-12-07
+G0361,Egypt,28,Transient,Standard,2023-01-07
+G0362,Other Arab,61,Contract,Standard,2022-11-09
+G0363,Egypt,42,Transient,Standard,2022-12-24
+G0364,Europe,35,Transient,Standard,2023-01-30
+G0365,Egypt,63,Transient,Standard,2024-06-29
+G0366,Other Arab,63,Corporate,Standard,2022-10-10
+G0367,Asia,32,Transient,Standard,2024-02-16
+G0368,Egypt,52,Transient,Silver,2022-12-28
+G0369,Other Arab,36,Transient,Gold,2023-10-13
+G0370,Asia,38,Corporate,Silver,2023-05-22
+G0371,Egypt,34,Transient,Silver,2021-08-30
+G0372,Asia,35,Transient,Standard,2021-10-31
+G0373,Asia,33,Transient,Gold,2021-04-15
+G0374,Egypt,43,Transient,Standard,2021-04-30
+G0375,Other Arab,56,Corporate,Silver,2022-01-11
+G0376,Europe,33,Transient,Standard,2021-03-12
+G0377,Egypt,28,Transient,Silver,2024-10-08
+G0378,Egypt,31,Corporate,Silver,2022-05-03
+G0379,Other,60,Corporate,Silver,2023-06-04
+G0380,Egypt,46,Corporate,Standard,2023-11-09
+G0381,Egypt,38,Transient,Gold,2024-08-02
+G0382,Egypt,,Transient,Standard,2022-05-28
+G0383,Egypt,36,Transient,Standard,2023-12-07
+G0384,Asia,48,Corporate,Standard,2021-02-08
+G0385,Europe,50,Transient,Standard,2022-07-07
+G0386,Egypt,39,Transient,Standard,2022-06-11
+G0387,Other Arab,39,Transient,Silver,2024-05-19
+G0388,Other Arab,49,Corporate,Silver,2024-05-06
+G0389,Europe,29,Transient,Silver,2021-03-17
+G0390,Other Arab,61,Corporate,Silver,2023-08-14
+G0391,Europe,38,Contract,Standard,2021-04-22
+G0392,Other Arab,44,Corporate,Silver,2024-05-09
+G0393,Egypt,27,Transient,Standard,2022-01-21
+G0394,Europe,53,Group,Standard,2021-09-01
+G0395,Other Arab,18,Transient,Silver,2024-05-23
+G0396,Europe,33,Transient,Standard,2022-09-12
+G0397,Asia,28,Transient,Standard,2024-09-17
+G0398,Egypt,35,Transient,Standard,2022-06-04
+G0399,Asia,39,Transient,Gold,2022-10-22
+G0400,Other,36,Transient,Standard,2024-05-03
+G0401,Egypt,47,Transient,Standard,2023-12-13
+G0402,Egypt,56,Transient,Standard,2024-01-07
+G0403,Europe,38,Transient,Silver,2024-04-21
+G0404,Egypt,48,Transient,Standard,2023-06-13
+G0405,Egypt,27,Transient,Standard,2023-07-30
+G0406,Egypt,45,Transient,Silver,2023-06-18
+G0407,Egypt,26,Group,Silver,2024-04-24
+G0408,Egypt,30,Transient,Standard,2022-06-26
+G0409,Europe,29,Transient,Silver,2022-02-13
+G0410,Egypt,21,Transient,gold,2023-08-21
+G0411,Egypt,25,Transient,Gold,2023-06-24
+G0412,Other,22,Transient,Standard,2021-12-15
+G0413,Asia,33,Corporate,Silver,2022-04-03
+G0414,Other Arab,32,Transient,Silver,2021-03-03
+G0415,Other Arab,39,Transient,Standard,2022-12-01
+G0416,Europe,53,Corporate,Gold,2023-05-15
+G0417,Egypt,28,Transient,Standard,2021-04-17
+G0418,Asia,34,Transient,Standard,2023-03-07
+G0419,Europe,29,Transient,Standard,2023-01-11
+G0420,Other Arab,41,Group,Standard,2024-01-15
+G0421,Other Arab,35,Corporate,Silver,2021-05-29
+G0422,Europe,37,Transient,Silver,2023-07-15
+G0423,Other,30,Transient,Silver,2021-01-01
+G0424,Europe,18,Transient,Standard,2024-05-25
+G0425,Other Arab,38,Corporate,Gold,2024-10-02
+G0426,Egypt,39,Corporate,Standard,2022-06-26
+G0427,Other Arab,51,Transient,Standard,2023-07-18
+G0428,Egypt,39,Transient,Standard,2021-09-12
+G0429,Europe,33,Corporate,Standard,2021-07-27
+G0430,Europe,21,Transient,Standard,2021-09-16
+G0431,Egypt,50,Transient,Silver,2021-05-26
+G0432,Europe,22,Transient,Gold,2023-03-08
+G0433,Egypt,35,Corporate,Standard,2022-08-15
+G0434,Other Arab,39,Transient,Standard,2024-10-26
+G0435,Other Arab,29,Transient,Standard,2021-03-06
+G0436,Egypt,41,Corporate,Standard,2024-09-07
+G0437,Egypt,32,Transient,Silver,2021-02-06
+G0438,Egypt,30,Transient,Silver,2023-08-08
+G0439,Other Arab,34,Transient,Standard,2022-02-11
+G0440,Europe,26,Transient,Standard,2022-07-13
+G0441,Asia,38,Transient,Standard,2021-04-11
+G0442,Egypt,41,Transient,Standard,2024-02-26
+G0443,Europe,47,Corporate,Standard,2023-05-31
+G0444,Europe,37,Transient,Standard,2023-01-13
+G0445,Other Arab,29,Transient,Silver,2021-08-24
+G0446,Asia,23,Transient,Standard,2023-09-28
+G0447,Europe,35,Transient,Silver,2022-12-21
+G0448,Asia,36,Group,Standard,2022-07-12
+G0449,Asia,18,Group,Silver,2022-04-27
+G0450,Other Arab,42,Corporate,Standard,2024-02-14
+G0451,Europe,41,Transient,Silver,2022-12-02
+G0452,Europe,22,Transient,Silver,2022-05-23
+G0453,Other Arab,38,Contract,Gold,2022-07-08
+G0454,Egypt,40,Transient,Standard,2022-06-04
+G0455,Other Arab,26,Transient,Silver,2022-05-13
+G0456,Egypt,38,Transient,Silver,2021-07-27
+G0457,Other Arab,47,Transient,Standard,2021-10-27
+G0458,Other Arab,40,Transient,Silver,2022-05-10
+G0459,Asia,37,Corporate,Gold,2022-06-02
+G0460,Egypt,38,Corporate,Standard,2022-11-09
+G0461,Other,18,Transient,Standard,2021-01-10
+G0462,Egypt,18,Transient,Standard,2021-11-24
+G0463,Asia,39,Corporate,Gold,2022-08-08
+G0464,Europe,38,Contract,Gold,2021-04-29
+G0465,Asia,50,Group,Silver,2021-07-19
+G0466,Egypt,26,Transient,Standard,2023-12-30
+G0467,Europe,32,Transient,Standard,2022-07-04
+G0468,Europe,29,Transient,Silver,2021-10-29
+G0469,Europe,24,Transient,Standard,2024-02-23
+G0470,Egypt,44,Contract,Standard,2024-05-24
+G0471,Europe,41,Corporate,Standard,2021-08-01
+G0472,Egypt,46,Contract,Standard,2024-08-10
+G0473,Asia,35,Transient,Standard,2024-02-28
+G0474,Asia,29,Transient,Standard,2022-05-29
+G0475,Egypt,40,Transient,Standard,2024-06-23
+G0476,Other Arab,59,Contract,Gold,2023-04-02
+G0477,Egypt,44,Transient,Gold,2024-09-13
+G0478,Europe,53,Transient,Standard,2022-11-04
+G0479,Egypt,33,Transient,Standard,2021-09-05
+G0480,Other,19,Transient,Standard,2022-05-29
+G0481,Asia,30,Corporate,Standard,2022-10-12
+G0482,Other,34,Transient,Silver,2022-06-01
+G0483,Europe,41,Transient,Silver,2021-06-17
+G0484,Egypt,48,Corporate,Standard,2022-06-17
+G0485,Other Arab,40,Corporate,Silver,2024-03-09
+G0486,Europe,41,Group,gold,2023-08-10
+G0487,Other Arab,28,Transient,Standard,2024-06-12
+G0488,Egypt,31,Transient,Silver,2021-01-22
+G0489,Asia,22,Transient,Gold,2023-05-23
+G0490,Other Arab,50,Group,Standard,2022-08-19
+G0491,Egypt,21,Transient,Standard,2021-05-25
+G0492,Asia,32,Transient,Standard,2021-09-01
+G0493,Europe,56,Corporate,Standard,2023-01-27
+G0494,Egypt,40,Transient,Standard,2023-01-20
+G0495,Europe,28,Transient,Silver,2024-07-14
+G0496,Egypt,37,Transient,Gold,2022-03-07
+G0497,Egypt,32,Transient,Silver,2024-02-15
+G0498,Egypt,22,Corporate,Standard,2022-12-31
+G0499,Asia,43,Transient,Standard,2022-02-11
+G0500,Europe,48,Contract,Silver,2023-10-31
+G0501,Europe,34,Transient,Gold,2024-04-20
+G0502,Egypt,37,Transient,Standard,2023-01-04
+G0503,Other Arab,48,Transient,Standard,2024-01-15
+G0504,Egypt,45,Transient,Standard,2022-04-09
+G0505,Egypt,38,Transient,Standard,2021-02-11
+G0506,Egypt,32,Transient,Gold,2023-11-17
+G0507,Other,28,Transient,Standard,2024-05-31
+G0508,Asia,43,Transient,Standard,2021-02-24
+G0509,Europe,37,Transient,Standard,2021-05-03
+G0510,Egypt,24,Transient,Silver,2022-09-15
+G0511,Egypt,34,Transient,Silver,2022-02-07
+G0512,Europe,45,Corporate,Silver,2022-11-20
+G0513,Egypt,18,Transient,Standard,2023-02-16
+G0514,Asia,34,Transient,Standard,2021-04-04
+G0515,Europe,43,Group,Standard,2021-03-06
+G0516,Egypt,27,Corporate,Standard,2023-12-12
+G0517,Egypt,58,Group,Silver,2023-08-29
+G0518,Other Arab,33,Corporate,Standard,2022-03-17
+G0519,Asia,29,Transient,Standard,2023-04-17
+G0520,Europe,34,Corporate,Standard,2021-07-13
+G0521,Egypt,49,Transient,Standard,2024-01-11
+G0522,Europe,28,Transient,Standard,2022-12-16
+G0523,Asia,51,Contract,Standard,2023-01-15
+G0524,Europe,26,Transient,Standard,2024-08-01
+G0525,Asia,29,Transient,Standard,2024-10-25
+G0526,Asia,36,Transient,Silver,2023-07-15
+G0527,Egypt,19,Transient,Standard,2021-12-04
+G0528,Other Arab,37,Transient,Standard,2024-02-10
+G0529,Egypt,28,Transient,Standard,2024-03-19
+G0530,Egypt,46,Corporate,Standard,2022-02-25
+G0531,Asia,21,Transient,Standard,2023-11-19
+G0532,Other,31,Transient,Silver,2022-02-23
+G0533,Egypt,42,Corporate,Silver,2022-11-25
+G0534,Asia,29,Transient,Standard,2024-07-27
+G0535,Egypt,32,Corporate,Standard,2022-07-25
+G0536,Egypt,30,Transient,Gold,2022-02-04
+G0537,Other Arab,48,Corporate,Standard,2023-07-18
+G0538,Europe,43,Contract,Standard,2022-04-29
+G0539,Asia,19,Contract,Silver,2021-10-11
+G0540,Europe,46,Transient,Silver,2021-12-28
+G0541,Other Arab,43,Transient,Standard,2022-04-25
+G0542,Other Arab,45,Corporate,Standard,2023-07-01
+G0543,Asia,130,Transient,Silver,2022-06-25
+G0544,Other Arab,27,Transient,Gold,2023-10-17
+G0545,Egypt,44,Corporate,Silver,2021-06-29
+G0546,Asia,36,Corporate,Standard,2023-05-25
+G0547,Other,39,Transient,Gold,2021-09-30
+G0548,Egypt,21,Transient,Silver,2021-11-12
+G0549,Europe,40,Transient,Standard,2022-02-26
+G0550,Egypt,46,Transient,Standard,2024-04-23
+G0551,Europe,35,Transient,Silver,2022-09-21
+G0552,Europe,48,Transient,Standard,2021-09-23
+G0553,Europe,27,Transient,Silver,2021-08-09
+G0554,Egypt,30,Transient,Standard,2024-07-17
+G0555,Egypt,43,Transient,Standard,2023-09-10
+G0556,Egypt,35,Transient,Standard,2021-05-09
+G0557,Egypt,18,Corporate,Standard,2022-01-15
+G0558,Other Arab,34,Group,Standard,2021-09-02
+G0559,Europe,43,Corporate,Silver,2022-05-14
+G0560,Egypt,42,Transient,Standard,2024-05-31
+G0561,Egypt,52,Transient,Standard,2024-01-03
+G0562,Egypt,50,Corporate,Standard,2022-02-22
+G0563,Europe,31,Transient,Standard,2024-08-16
+G0564,Europe,41,Transient,Silver,2022-05-19
+G0565,Other Arab,24,Transient,Standard,2024-09-05
+G0566,Other Arab,18,Transient,Silver,2023-10-26
+G0567,Europe,48,Corporate,Standard,2021-09-12
+G0568,Other,33,Corporate,Standard,2023-09-18
+G0569,Asia,41,Corporate,Standard,2023-04-20
+G0570,Europe,18,Transient,Standard,2021-01-25
+G0571,Egypt,43,Group,Gold,2023-03-14
+G0572,Other Arab,44,Transient,Standard,2023-04-06
+G0573,Other Arab,36,Transient,Silver,2023-03-12
+G0574,Other Arab,45,Group,Standard,2023-04-16
+G0575,Europe,40,Transient,Silver,2021-02-15
+G0576,Other Arab,39,Transient,Silver,2022-04-09
+G0577,Europe,36,Corporate,Standard,2021-12-12
+G0578,Egypt,41,Corporate,Standard,2024-04-11
+G0579,Asia,50,Transient,Standard,2022-11-13
+G0580,Other,47,Corporate,Standard,2022-03-15
+G0581,Egypt,24,Transient,Gold,2024-03-04
+G0582,Europe,36,Transient,Standard,2021-01-29
+G0583,Europe,34,Transient,Silver,2022-12-21
+G0584,Europe,19,Transient,Silver,2022-08-29
+G0585,Europe,38,Transient,Silver,2024-03-14
+G0586,Europe,18,Transient,Gold,2023-03-24
+G0587,Europe,51,Transient,Standard,2023-06-07
+G0588,Egypt,44,Corporate,Standard,2024-03-25
+G0589,Egypt,40,Transient,Standard,2024-01-05
+G0590,Asia,29,Contract,Standard,2021-02-01
+G0591,Egypt,49,Transient,Standard,2021-08-24
+G0592,Other Arab,43,Transient,Standard,2023-06-08
+G0593,Asia,45,Corporate,Standard,2021-12-23
+G0594,Other Arab,58,Transient,Standard,2024-02-01
+G0595,Other,33,Transient,Standard,2024-10-08
+G0596,Egypt,32,Transient,Silver,2022-05-14
+G0597,Egypt,39,Transient,Standard,2023-04-01
+G0598,Other Arab,37,Transient,Silver,2024-01-18
+G0599,Other Arab,28,Group,Silver,2024-02-16
+G0600,Other Arab,46,Corporate,Silver,2021-07-29
+G0601,Europe,28,Transient,Silver,2024-04-01
+G0602,Other Arab,44,Transient,Standard,2021-08-21
+G0603,,44,Transient,Gold,2023-02-04
+G0604,Europe,27,Corporate,Standard,2022-05-05
+G0605,Egypt,37,Corporate,Standard,2024-04-10
+G0606,Egypt,18,Transient,Standard,2022-02-11
+G0607,Egypt,55,Corporate,Silver,2022-05-28
+G0608,Egypt,45,Transient,Silver,2021-03-10
+G0609,Egypt,40,Transient,Standard,2021-02-10
+G0610,Asia,31,Transient,Standard,2023-10-15
+G0611,Europe,46,Transient,Standard,2022-04-01
+G0612,Egypt,40,Transient,Gold,2023-04-04
+G0613,Egypt,28,Transient,Silver,2022-02-22
+G0614,Egypt,31,Transient,Standard,2021-09-16
+G0615,Asia,32,Transient,Standard,2021-08-16
+G0616,Europe,28,Transient,Standard,2023-01-09
+G0617,Other,53,Transient,Standard,2021-05-15
+G0618,Europe,55,Transient,Standard,2023-12-10
+G0619,Asia,55,Transient,Standard,2021-05-07
+G0620,Other Arab,54,Contract,Standard,2022-04-30
+G0621,Other,45,Transient,Standard,2024-02-21
+G0622,Egypt,27,Transient,Silver,2021-12-26
+G0623,Egypt,38,Corporate,Gold,2021-09-01
+G0624,Asia,36,Transient,Standard,2022-12-04
+G0625,Egypt,33,Group,Standard,2021-01-25
+G0626,Asia,23,Contract,Silver,2022-08-25
+G0627,Egypt,47,Transient,Standard,2023-03-31
+G0628,Egypt,26,Transient,Standard,2022-05-25
+G0629,Asia,43,Transient,Standard,2021-01-31
+G0630,Egypt,40,Transient,Standard,2021-10-06
+G0631,Egypt,27,Transient,Standard,2024-07-20
+G0632,Other Arab,28,Transient,Gold,2022-07-15
+G0633,Egypt,47,Group,Standard,2023-07-30
+G0634,Other Arab,40,Transient,Standard,2021-01-01
+G0635,Europe,35,Transient,Standard,2024-02-27
+G0636,Egypt,24,Transient,Standard,2023-06-18
+G0637,Egypt,28,Transient,Silver,2022-02-22
+G0638,Europe,31,Transient,Silver,2022-07-31
+G0639,Egypt,45,Corporate,Standard,2021-01-19
+G0640,Asia,24,Group,Gold,2024-10-20
+G0641,Egypt,42,Transient,Gold,2022-09-06
+G0642,Egypt,18,Corporate,Standard,2021-08-07
+G0643,Other Arab,29,Contract,Standard,2022-12-02
+G0644,Europe,41,Corporate,Standard,2021-10-15
+G0645,Europe,35,Contract,Silver,2024-05-26
+G0646,Egypt,41,Corporate,Standard,2021-08-03
+G0647,Other,41,Transient,Standard,2022-10-17
+G0648,Other,30,Transient,Gold,2021-01-10
+G0649,Europe,29,Corporate,Standard,2022-05-01
+G0650,Other,25,Transient,Standard,2022-01-02
+G0651,Egypt,27,Transient,Silver,2023-12-09
+G0652,Asia,44,Transient,Silver,2022-06-30
+G0653,Other Arab,37,Transient,Silver,2022-04-05
+G0654,Egypt,39,Transient,Standard,2022-11-02
+G0655,Asia,47,Corporate,Standard,2022-12-04
+G0656,Egypt,25,Transient,Standard,2023-08-14
+G0657,Europe,21,Transient,Standard,2024-02-11
+G0658,Europe,24,Transient,Silver,2022-12-25
+G0659,Other,41,Transient,Silver,2022-12-19
+G0660,Egypt,33,Transient,Standard,2023-10-25
+G0661,Asia,29,Transient,Standard,2024-04-20
+G0662,Other Arab,31,Transient,Gold,2024-03-05
+G0663,Asia,29,Group,Standard,2022-06-26
+G0664,Other Arab,32,Transient,Standard,2023-09-30
+G0665,Other Arab,36,Transient,Standard,2023-07-30
+G0666,Egypt,53,Contract,Silver,2024-06-06
+G0667,Europe,38,Corporate,Standard,2022-03-28
+G0668,Other Arab,37,Corporate,Standard,2023-05-05
+G0669,Other Arab,28,Transient,Gold,2023-07-31
+G0670,Other,18,Transient,Silver,2023-04-26
+G0671,Egypt,36,Corporate,Standard,2022-08-09
+G0672,Other Arab,36,Transient,Standard,2023-04-20
+G0673,Europe,44,Transient,Standard,2024-08-19
+G0674,Europe,46,Transient,Gold,2023-03-30
+G0675,Asia,43,Corporate,Silver,2023-08-20
+G0676,Egypt,37,Transient,Silver,2022-03-10
+G0677,Europe,30,Transient,Silver,2023-05-19
+G0678,Egypt,41,Transient,Silver,2021-06-09
+G0679,Asia,48,Transient,Silver,2022-08-07
+G0680,Other Arab,41,Transient,Standard,2021-04-10
+G0681,Egypt,51,Corporate,Standard,2021-08-26
+G0682,Other,41,Contract,Silver,2023-11-19
+G0683,Asia,18,Transient,Standard,2021-02-05
+G0684,Egypt,24,Transient,Silver,2023-10-17
+G0685,Egypt,42,Corporate,Silver,2024-03-25
+G0686,Other Arab,38,Transient,Standard,2023-07-22
+G0687,Egypt,55,Contract,Silver,2023-11-14
+G0688,Asia,39,Transient,Standard,2021-03-02
+G0689,Europe,47,Contract,Silver,2021-03-30
+G0690,Other,25,Corporate,Standard,2023-11-02
+G0691,Asia,40,Transient,Standard,2022-02-18
+G0692,Egypt,47,Transient,Silver,2022-03-11
+G0693,Asia,18,Transient,Silver,2024-07-22
+G0694,Europe,33,Transient,Standard,2023-05-28
+G0695,Other,49,Corporate,Standard,2021-09-11
+G0696,Other Arab,19,Transient,Gold,2022-02-16
+G0697,Egypt,46,Transient,Standard,2021-01-09
+G0698,Egypt,46,Corporate,Silver,2021-11-21
+G0699,Europe,52,Transient,Standard,2021-09-25
+G0700,Europe,39,Corporate,Silver,2021-03-15
+G0701,Europe,47,Transient,Standard,2022-07-21
+G0702,Europe,31,Transient,Silver,2022-05-23
+G0703,Other Arab,30,Transient,Standard,2023-06-21
+G0704,Other Arab,36,Transient,Standard,2023-04-05
+G0705,Other Arab,56,Contract,Silver,2023-06-29
+G0706,Asia,45,Transient,Silver,2022-10-30
+G0707,Other Arab,39,Corporate,Standard,2024-08-06
+G0708,Asia,35,Corporate,Standard,2023-06-13
+G0709,Other,33,Transient,Standard,2024-08-01
+G0710,Egypt,33,Transient,Silver,2023-07-27
+G0711,Egypt,44,Group,Standard,2022-03-08
+G0712,Egypt,23,Corporate,Standard,2023-12-17
+G0713,Asia,50,Corporate,Standard,2021-12-11
+G0714,Other,39,Corporate,Standard,2024-05-15
+G0715,Other Arab,33,Corporate,Gold,2023-01-25
+G0716,Europe,43,Transient,Standard,2024-08-20
+G0717,Egypt,45,Transient,Silver,2024-01-06
+G0718,Other Arab,18,Transient,Standard,2022-08-30
+G0719,Europe,24,Transient,Standard,2024-08-02
+G0720,Other Arab,44,Transient,Standard,2023-06-13
+G0721,Europe,28,Transient,Standard,2021-06-17
+G0722,Egypt,37,Transient,Gold,2024-08-04
+G0723,Other Arab,23,Corporate,Gold,2021-10-15
+G0724,Egypt,42,Transient,Standard,2024-10-24
+G0725,Egypt,31,Transient,Standard,2023-02-14
+G0726,Egypt,31,Transient,Gold,2022-05-24
+G0727,Asia,41,Transient,Standard,2024-10-10
+G0728,Egypt,53,Transient,Standard,2023-07-28
+G0729,,38,Transient,Gold,2022-06-14
+G0730,Asia,24,Transient,Gold,2024-06-13
+G0731,Egypt,42,Transient,Standard,2023-06-30
+G0732,Europe,52,Corporate,Silver,2024-05-22
+G0733,Other Arab,29,Transient,Standard,2024-05-30
+G0734,Egypt,35,Transient,Gold,2024-03-07
+G0735,Egypt,37,Transient,Gold,2021-04-02
+G0736,Egypt,28,Transient,Silver,2021-01-30
+G0737,Egypt,41,Group,Silver,2021-11-19
+G0738,,40,Group,Standard,2021-06-10
+G0739,Asia,35,Transient,Standard,2023-06-02
+G0740,Asia,23,Transient,Silver,2021-12-12
+G0741,Europe,40,Corporate,Silver,2021-08-22
+G0742,Egypt,59,Transient,Standard,2022-02-27
+G0743,Asia,46,Corporate,Silver,2022-05-11
+G0744,Egypt,30,Transient,Gold,2024-08-30
+G0745,Asia,30,Transient,Silver,2021-09-14
+G0746,Europe,37,Transient,Silver,2024-07-25
+G0747,Egypt,29,Transient,Silver,2021-05-18
+G0748,Asia,54,Contract,Standard,2022-04-28
+G0749,Egypt,39,Corporate,Silver,2023-03-13
+G0750,Europe,45,Transient,Silver,2021-07-20
+G0751,Europe,45,Corporate,Standard,2021-01-07
+G0752,Europe,33,Transient,Standard,2024-08-12
+G0753,Egypt,39,Transient,Silver,2024-07-12
+G0754,Europe,25,Transient,Standard,2023-06-10
+G0755,Other Arab,35,Transient,Silver,2021-01-02
+G0756,Other Arab,42,Transient,Silver,2024-10-03
+G0757,Asia,41,Corporate,Standard,2023-04-04
+G0758,Europe,18,Corporate,Standard,2022-03-16
+G0759,Egypt,35,Transient,Silver,2023-05-16
+G0760,Egypt,50,Corporate,Standard,2022-05-08
+G0761,Europe,38,Transient,Standard,2024-05-12
+G0762,Europe,26,Transient,Standard,2021-11-21
+G0763,Egypt,49,Transient,Silver,2022-02-18
+G0764,Egypt,34,Corporate,Gold,2024-03-07
+G0765,Egypt,34,Corporate,Standard,2023-03-15
+G0766,Europe,16,Corporate,Standard,2024-04-17
+G0767,Egypt,36,Transient,Gold,2024-03-05
+G0768,Egypt,35,Transient,Standard,2022-03-17
+G0769,Other Arab,36,Contract,Standard,2024-04-15
+G0770,Asia,32,Transient,Standard,2023-06-17
+G0771,Egypt,18,Transient,Standard,2021-04-17
+G0772,Asia,39,Transient,Silver,2023-12-29
+G0773,Egypt,31,Transient,Standard,2023-06-12
+G0774,Other,37,Transient,Standard,2021-01-05
+G0775,Europe,42,Transient,Standard,2021-05-04
+G0776,Egypt,35,Transient,Silver,2021-12-06
+G0777,Egypt,21,Transient,Standard,2024-03-31
+G0778,Asia,37,Corporate,Standard,2022-10-12
+G0779,Egypt,21,Transient,Standard,2024-10-07
+G0780,Egypt,48,Corporate,Silver,2024-09-22
+G0781,Other Arab,18,Transient,Silver,2024-06-07
+G0782,Other Arab,38,Corporate,Gold,2022-09-30
+G0783,Egypt,50,Contract,Standard,2021-02-26
+G0784,Egypt,33,Transient,Standard,2022-05-28
+G0785,Egypt,30,Corporate,Silver,2024-03-20
+G0786,Other Arab,46,Transient,Standard,2022-05-31
+G0787,Asia,36,Corporate,Gold,2022-10-27
+G0788,Europe,34,Corporate,Gold,2022-02-05
+G0789,Egypt,35,Transient,Silver,2023-09-11
+G0790,Egypt,42,Transient,Standard,2022-10-17
+G0791,Asia,26,Transient,Silver,2022-07-11
+G0792,Asia,23,Transient,Gold,2024-10-07
+G0793,Other Arab,38,Transient,Standard,2022-12-22
+G0794,Egypt,55,Corporate,Gold,2021-03-25
+G0795,Egypt,37,Group,Standard,2023-12-23
+G0796,Other Arab,49,Transient,Silver,2024-08-27
+G0797,Europe,35,Corporate,Standard,2024-08-15
+G0798,Europe,35,Transient,Standard,2022-03-04
+G0799,Europe,29,Corporate,Standard,2022-08-18
+G0800,Egypt,37,Transient,Standard,2022-11-30
+G0801,Europe,27,Transient,Gold,2022-12-16
+G0802,Europe,29,Transient,Silver,2021-04-23
+G0803,Asia,53,Corporate,Standard,2024-02-16
+G0804,Egypt,42,Transient,Standard,2024-04-09
+G0805,Asia,37,Transient,Standard,2023-06-26
+G0806,Asia,26,Transient,Silver,2023-05-31
+G0807,Europe,40,Transient,Gold,2021-10-31
+G0808,Egypt,52,Corporate,Standard,2021-03-06
+G0809,Asia,38,Transient,Gold,2021-02-20
+G0810,Other Arab,18,Transient,Silver,2021-01-12
+G0811,Asia,30,Corporate,Silver,2021-01-18
+G0812,Europe,35,Corporate,Silver,2024-04-04
+G0813,Asia,27,Corporate,Silver,2022-10-03
+G0814,Egypt,43,Transient,Standard,2022-09-08
+G0815,Other,23,Transient,Standard,2024-01-09
+G0816,Egypt,40,Transient,Standard,2021-05-10
+G0817,Egypt,18,Transient,Silver,2023-08-03
+G0818,Europe,30,Transient,Standard,2022-06-07
+G0819,Egypt,18,Transient,Standard,2023-05-24
+G0820,Europe,41,Transient,Silver,2021-02-27
+G0821,Europe,57,Transient,Standard,2023-02-24
+G0822,Egypt,27,Transient,Standard,2023-10-24
+G0823,Egypt,28,Corporate,Standard,2024-09-23
+G0824,Other Arab,30,Corporate,Standard,2022-03-09
+G0825,Europe,46,Transient,Standard,2024-08-29
+G0826,Egypt,41,Corporate,Standard,2024-07-05
+G0827,Egypt,28,Transient,Standard,2022-11-26
+G0828,Egypt,44,Transient,Gold,2023-08-30
+G0829,Other Arab,43,Transient,Standard,2022-03-25
+G0830,Europe,45,Transient,Silver,2024-02-27
+G0831,Asia,46,Corporate,Standard,2023-12-05
+G0832,Other Arab,38,Transient,Silver,2021-01-29
+G0833,Egypt,24,Transient,Standard,2023-02-10
+G0834,Egypt,42,Corporate,Standard,2022-08-27
+G0835,Egypt,38,Transient,Silver,2021-01-03
+G0836,Egypt,25,Transient,Standard,2022-12-29
+G0837,Egypt,46,Corporate,Silver,2024-09-18
+G0838,Egypt,42,Corporate,Standard,2022-11-22
+G0839,Egypt,44,Group,Standard,2021-01-23
+G0840,Asia,35,Transient,Standard,2024-04-22
+G0841,Europe,20,Transient,Standard,2022-09-01
+G0842,Egypt,41,Contract,Gold,2022-09-27
+G0843,Europe,25,Transient,Silver,2022-02-10
+G0844,Other,32,Corporate,Silver,2022-03-09
+G0845,Other Arab,34,Contract,Standard,2022-11-22
+G0846,Egypt,24,Transient,Standard,2021-07-17
+G0847,Europe,30,Transient,Silver,2024-04-13
+G0848,Europe,38,Transient,Silver,2023-01-01
+G0849,Egypt,26,Transient,Silver,2024-03-09
+G0850,Asia,30,Transient,Standard,2023-11-14
+G0851,Egypt,18,Transient,Standard,2022-07-12
+G0852,Egypt,18,Transient,gold,2021-08-11
+G0853,Other Arab,33,Transient,Standard,2022-12-11
+G0854,Other Arab,31,Transient,Standard,2022-12-10
+G0855,Europe,32,Transient,Silver,2021-11-02
+G0856,Europe,35,Transient,Standard,2024-07-04
+G0857,Egypt,31,Transient,Standard,2021-02-17
+G0858,Europe,53,Corporate,Gold,2023-06-29
+G0859,Europe,41,Transient,Standard,2021-09-21
+G0860,Other Arab,35,Corporate,Standard,2021-01-18
+G0861,Asia,44,Contract,Standard,2021-02-20
+G0862,Egypt,25,Transient,Standard,2023-06-05
+G0863,Egypt,33,Transient,Standard,2021-04-15
+G0864,Egypt,39,Transient,Gold,2022-03-07
+G0865,Asia,36,Transient,Silver,2021-02-21
+G0866,Egypt,38,Transient,Standard,2023-03-04
+G0867,Egypt,29,Corporate,Standard,2022-10-23
+G0868,Egypt,37,Corporate,Gold,2022-05-17
+G0869,Egypt,47,Corporate,Standard,2023-04-22
+G0870,Egypt,35,Transient,Silver,2023-06-18
+G0871,Egypt,24,Transient,Silver,2022-04-07
+G0872,Other,30,Transient,Standard,2022-03-05
+G0873,Europe,36,Transient,Silver,2021-05-17
+G0874,Egypt,58,Corporate,Silver,2022-02-23
+G0875,,29,Transient,Gold,2021-09-03
+G0876,Egypt,43,Transient,Standard,2024-08-29
+G0877,Egypt,38,Transient,Standard,2022-03-04
+G0878,Asia,48,Corporate,Standard,2021-08-01
+G0879,Europe,34,Corporate,Standard,2022-01-25
+G0880,Egypt,48,Corporate,Gold,2021-03-14
+G0881,Egypt,46,Transient,Silver,2021-08-26
+G0882,Asia,33,Transient,Standard,2024-01-08
+G0883,Europe,33,Transient,Standard,2022-03-21
+G0884,Egypt,22,Transient,Standard,2023-09-02
+G0885,Europe,30,Corporate,Standard,2022-08-03
+G0886,Asia,25,Transient,Standard,2021-09-12
+G0887,Egypt,44,Corporate,Standard,2024-01-15
+G0888,Other Arab,39,Transient,Standard,2021-07-28
+G0889,Egypt,31,Transient,Gold,2021-01-08
+G0890,Europe,26,Corporate,Standard,2021-06-26
+G0891,Egypt,35,Transient,Silver,2023-12-23
+G0892,Europe,42,Corporate,Silver,2023-04-10
+G0893,Egypt,35,Transient,Silver,2021-08-26
+G0894,Europe,41,Transient,Standard,2024-05-17
+G0895,Egypt,26,Transient,Silver,2022-04-03
+G0896,Other,,Transient,Standard,2022-04-18
+G0897,Europe,38,Contract,Standard,2022-03-01
+G0898,Asia,35,Corporate,Silver,2024-08-01
+G0899,Europe,21,Transient,Silver,2021-01-27
+G0900,Asia,,Corporate,Standard,2023-06-06
+G0901,Egypt,47,Corporate,Standard,2023-06-03
+G0902,Europe,47,Corporate,Standard,2023-11-22
+G0903,Europe,36,Corporate,Standard,2021-08-12
+G0904,Europe,28,Group,Gold,2021-09-06
+G0905,Egypt,28,Transient,Standard,2023-10-07
+G0906,Asia,50,Transient,Standard,2024-06-20
+G0907,Other,40,Corporate,Standard,2021-05-09
+G0908,Other Arab,51,Corporate,Standard,2023-12-18
+G0909,Other Arab,38,Transient,Standard,2021-12-31
+G0910,Egypt,39,Corporate,Standard,2024-08-17
+G0911,Europe,29,Transient,Silver,2023-08-30
+G0912,Europe,22,Transient,Standard,2023-12-16
+G0913,Europe,22,Transient,Silver,2023-02-06
+G0914,Other Arab,44,Corporate,Gold,2021-10-22
+G0915,Other Arab,41,Group,Standard,2023-06-06
+G0916,Europe,34,Transient,Standard,2024-07-04
+G0917,Other Arab,43,Transient,Standard,2022-08-30
+G0918,Egypt,51,Transient,Standard,2024-02-26
+G0919,Egypt,40,Transient,Gold,2024-06-23
+G0920,Europe,41,Transient,Standard,2022-06-30
+G0921,Asia,31,Transient,Gold,2024-01-13
+G0922,Egypt,35,Transient,Silver,2023-07-12
+G0923,Other Arab,26,Transient,Standard,2021-07-13
+G0924,Asia,47,Transient,Standard,2022-11-20
+G0925,Asia,18,Transient,Silver,2023-05-13
+G0926,Other Arab,49,Corporate,Standard,2022-01-08
+G0927,Egypt,48,Transient,Standard,2023-08-13
+G0928,Egypt,39,Transient,Standard,2023-03-06
+G0929,Asia,51,Corporate,Standard,2022-09-23
+G0930,Europe,31,Transient,Silver,2021-07-12
+G0931,Egypt,42,Corporate,Gold,2022-01-11
+G0932,Europe,36,Transient,Standard,2021-12-10
+G0933,Egypt,43,Group,Standard,2024-05-24
+G0934,Europe,36,Transient,Standard,2024-08-11
+G0935,Egypt,30,Transient,Gold,2023-04-03
+G0936,Asia,47,Corporate,Standard,2024-01-14
+G0937,Egypt,29,Transient,gold,2024-08-17
+G0938,Asia,28,Transient,Standard,2022-04-29
+G0939,Egypt,26,Transient,Gold,2024-09-18
+G0940,Other,29,Transient,Silver,2024-01-17
+G0941,Asia,34,Transient,Gold,2023-06-03
+G0942,Asia,48,Corporate,Standard,2021-01-14
+G0943,Egypt,28,Transient,Standard,2022-08-25
+G0944,Egypt,51,Transient,Gold,2023-11-10
+G0945,Egypt,23,Transient,Standard,2024-07-18
+G0946,Asia,47,Corporate,Standard,2024-01-27
+G0947,Asia,39,Corporate,Standard,2022-05-10
+G0948,Other Arab,37,Corporate,Standard,2021-03-07
+G0949,Other Arab,45,Transient,Standard,2022-08-29
+G0950,Europe,24,Transient,Silver,2024-03-09
+G0951,Egypt,53,Transient,Standard,2022-05-11
+G0952,Egypt,44,Transient,Gold,2021-06-14
+G0953,Other,50,Transient,Standard,2024-01-16
+G0954,Asia,58,Corporate,Silver,2023-12-06
+G0955,Europe,35,Corporate,Standard,2023-10-24
+G0956,Asia,24,Transient,Standard,2021-04-24
+G0957,Europe,41,Transient,Standard,2022-01-27
+G0958,Egypt,28,Transient,Standard,2024-08-05
+G0959,Other,50,Transient,Standard,2024-01-22
+G0960,Europe,48,Corporate,Standard,2022-05-30
+G0961,Other Arab,25,Transient,Standard,2022-02-08
+G0962,Egypt,23,Transient,Standard,2021-05-26
+G0963,Egypt,48,Transient,Standard,2024-10-06
+G0964,Egypt,54,Transient,Silver,2023-02-08
+G0965,Other Arab,51,Transient,Silver,2022-10-20
+G0966,Egypt,54,Corporate,Standard,2021-10-25
+G0967,Europe,44,Corporate,Standard,2024-06-23
+G0968,Egypt,35,Transient,Standard,2022-10-05
+G0969,Other Arab,49,Transient,Standard,2021-02-17
+G0970,Asia,40,Transient,Standard,2022-10-27
+G0971,Other Arab,33,Contract,Standard,2024-09-06
+G0972,Europe,29,Transient,Silver,2024-09-23
+G0973,Europe,25,Transient,Standard,2021-02-01
+G0974,Europe,38,Corporate,Standard,2021-10-19
+G0975,Europe,32,Transient,Standard,2023-03-06
+G0976,Europe,18,Transient,Silver,2024-05-09
+G0977,Other Arab,48,Corporate,Standard,2021-09-28
+G0978,Egypt,25,Transient,Standard,2021-11-16
+G0979,Asia,29,Transient,Silver,2021-06-13
+G0980,Other Arab,39,Corporate,Silver,2024-07-18
+G0981,Asia,49,Transient,Standard,2023-08-04
+G0982,Europe,21,Transient,Standard,2022-08-30
+G0983,Asia,32,Corporate,Standard,2021-11-14
+G0984,Egypt,48,Transient,Standard,2024-09-10
+G0985,Asia,33,Contract,Silver,2023-08-02
+G0986,Other Arab,34,Transient,Gold,2022-06-28
+G0987,Asia,39,Corporate,Silver,2024-07-29
+G0988,Europe,23,Transient,Standard,2021-10-10
+G0989,Egypt,18,Transient,Standard,2022-10-09
+G0990,Other Arab,35,Transient,Silver,2023-10-24
+G0991,Asia,40,Transient,Silver,2022-03-18
+G0992,Egypt,43,Corporate,Standard,2023-09-07
+G0993,Europe,38,Transient,Silver,2023-07-24
+G0994,Europe,26,Group,Standard,2023-04-29
+G0995,Egypt,38,Transient,Silver,2021-09-12
+G0996,Egypt,42,Transient,Standard,2024-02-17
+G0997,Europe,50,Transient,Gold,2021-04-14
+G0998,Europe,21,Transient,Gold,2021-09-15
+G0999,Europe,27,Transient,Standard,2021-01-26
+G1000,Egypt,39,Transient,Silver,2024-08-21
+G1001,Egypt,42,Corporate,Silver,2023-04-29
+G1002,Asia,26,Transient,Standard,2022-10-03
+G1003,Egypt,36,Group,Silver,2021-10-25
+G1004,Egypt,40,Group,Standard,2024-03-05
+G1005,Egypt,54,Transient,Standard,2023-01-04
+G1006,Other Arab,52,Contract,Standard,2021-01-18
+G1007,Egypt,40,Transient,Standard,2024-10-08
+G1008,Egypt,44,Transient,Standard,2023-12-30
+G1009,Egypt,31,Transient,Standard,2024-04-18
+G1010,Other Arab,47,Transient,Standard,2022-03-23
+G1011,Other Arab,44,Transient,Standard,2023-10-19
+G1012,Egypt,28,Transient,Silver,2023-07-31
+G1013,Europe,31,Transient,Gold,2021-04-28
+G1014,Asia,46,Corporate,Standard,2023-05-16
+G1015,Asia,33,Transient,Silver,2023-07-04
+G1016,Europe,56,Corporate,Silver,2022-05-12
+G1017,Egypt,41,Group,Standard,2022-01-13
+G1018,Egypt,30,Transient,Standard,2023-10-05
+G1019,Other Arab,31,Transient,Standard,2022-06-24
+G1020,Europe,42,Transient,Standard,2022-12-07
+G1021,Asia,29,Transient,Silver,2021-06-27
+G1022,Other Arab,44,Contract,Gold,2024-09-05
+G1023,Egypt,41,Transient,Gold,2022-12-25
+G1024,Egypt,51,Transient,Silver,2024-08-25
+G1025,Europe,34,Transient,Standard,2024-04-30
+G1026,Asia,25,Corporate,Standard,2021-07-02
+G1027,Other Arab,36,Transient,Silver,2023-09-15
+G1028,Europe,34,Transient,Standard,2023-05-10
+G1029,Europe,,Transient,Standard,2022-03-15
+G1030,Egypt,30,Transient,Standard,2023-09-01
+G1031,Egypt,38,Transient,Silver,2021-04-26
+G1032,Asia,36,Contract,Standard,2021-06-07
+G1033,Europe,37,Transient,Standard,2024-02-03
+G1034,Asia,51,Contract,Standard,2024-02-17
+G1035,Europe,30,Corporate,Gold,2021-08-09
+G1036,Other Arab,18,Transient,Standard,2023-09-13
+G1037,Other Arab,50,Transient,Gold,2023-09-05
+G1038,Egypt,18,Transient,Standard,2024-07-17
+G1039,Asia,35,Corporate,Standard,2023-04-21
+G1040,Other Arab,55,Contract,Standard,2023-10-10
+G1041,Egypt,43,Transient,Standard,2023-05-26
+G1042,Egypt,31,Transient,Gold,2022-10-23
+G1043,Egypt,40,Transient,Standard,2023-11-05
+G1044,Egypt,38,Corporate,Standard,2022-06-03
+G1045,Egypt,43,Corporate,Standard,2021-09-24
+G1046,Egypt,29,Corporate,Standard,2021-02-04
+G1047,Europe,32,Corporate,Silver,2024-02-17
+G1048,Egypt,40,Corporate,Standard,2023-10-26
+G1049,Asia,30,Transient,Standard,2021-02-17
+G1050,Egypt,40,Transient,Silver,2024-02-07
+G1051,Egypt,42,Transient,Silver,2021-06-25
+G1052,Asia,25,Transient,Standard,2022-12-08
+G1053,Europe,40,Transient,Silver,2024-01-31
+G1054,Asia,47,Contract,Standard,2022-06-30
+G1055,Asia,36,Transient,Gold,2022-09-21
+G1056,Egypt,28,Transient,Standard,2023-09-25
+G1057,Other Arab,50,Transient,Standard,2024-04-27
+G1058,Egypt,42,Corporate,Silver,2023-06-28
+G1059,Europe,32,Transient,Silver,2023-05-18
+G1060,Other Arab,31,Transient,Standard,2021-04-25
+G1061,Egypt,39,Transient,Silver,2021-02-20
+G1062,Other Arab,30,Transient,Gold,2021-11-12
+G1063,Europe,44,Transient,Standard,2022-08-19
+G1064,Asia,31,Corporate,Standard,2022-06-26
+G1065,Europe,63,Contract,Silver,2021-03-08
+G1066,Other Arab,24,Transient,Silver,2022-07-11
+G1067,Asia,47,Corporate,Silver,2021-06-07
+G1068,Asia,46,Group,Silver,2021-05-03
+G1069,Egypt,35,Transient,Standard,2023-06-26
+G1070,Asia,66,Corporate,Standard,2021-04-26
+G1071,Other Arab,29,Transient,Standard,2021-04-28
+G1072,Other Arab,21,Transient,Gold,2021-06-05
+G1073,Other Arab,29,Transient,Standard,2022-06-27
+G1074,Asia,54,Corporate,Silver,2022-04-20
+G1075,Asia,29,Transient,Silver,2024-06-27
+G1076,Other,22,Transient,Standard,2023-09-19
+G1077,Europe,47,Corporate,Gold,2021-06-10
+G1078,Europe,43,Transient,Standard,2023-09-02
+G1079,Egypt,40,Transient,Standard,2021-09-11
+G1080,Egypt,38,Corporate,Standard,2024-08-04
+G1081,Egypt,30,Transient,Standard,2021-03-22
+G1082,Europe,37,Transient,Standard,2024-08-07
+G1083,Other Arab,31,Transient,Standard,2023-11-10
+G1084,Europe,56,Contract,Standard,2023-04-07
+G1085,Europe,36,Transient,Standard,2023-08-24
+G1086,Asia,26,Contract,Silver,2022-08-20
+G1087,Other Arab,58,Corporate,Standard,2022-07-29
+G1088,Asia,47,Corporate,Gold,2023-03-16
+G1089,Other Arab,47,Corporate,Silver,2021-09-18
+G1090,Europe,53,Corporate,Standard,2022-01-04
+G1091,Europe,31,Transient,Standard,2024-03-10
+G1092,Egypt,23,Transient,Standard,2023-07-26
+G1093,Asia,35,Corporate,Gold,2024-06-01
+G1094,Other Arab,72,Transient,Standard,2022-02-27
+G1095,Europe,36,Transient,Standard,2024-01-28
+G1096,Asia,28,Transient,Standard,2023-02-11
+G1097,Other,44,Transient,Standard,2022-08-17
+G1098,Europe,35,Corporate,Standard,2021-10-28
+G1099,Asia,19,Transient,Silver,2021-08-09
+G1100,Asia,38,Transient,Silver,2022-02-11
+G1101,Europe,36,Transient,Gold,2024-07-02
+G1102,Other Arab,30,Transient,Standard,2022-06-14
+G1103,Egypt,40,Transient,Silver,2022-05-29
+G1104,Other Arab,33,Transient,Silver,2021-07-05
+G1105,Asia,62,Corporate,Gold,2024-07-03
+G1106,Egypt,,Transient,Standard,2022-10-15
+G1107,Egypt,27,Transient,Standard,2023-06-26
+G1108,Asia,18,Transient,Silver,2024-09-07
+G1109,Egypt,28,Transient,Silver,2021-02-17
+G1110,Egypt,39,Transient,Gold,2024-04-06
+G1111,Other,41,Transient,Silver,2022-05-27
+G1112,Asia,46,Transient,Standard,2022-12-17
+G1113,Egypt,41,Transient,Standard,2023-09-03
+G1114,Other Arab,30,Transient,Silver,2023-06-25
+G1115,Egypt,34,Corporate,Gold,2021-10-06
+G1116,Europe,33,Transient,Standard,2023-01-20
+G1117,Egypt,31,Transient,Silver,2023-05-10
+G1118,Egypt,38,Group,Silver,2023-03-27
+G1119,Other Arab,35,Transient,Standard,2021-03-15
+G1120,Egypt,41,Transient,Silver,2021-01-04
+G1121,Egypt,35,Transient,Gold,2023-06-05
+G1122,Egypt,21,Transient,Silver,2021-11-17
+G1123,Egypt,47,Transient,Silver,2024-03-23
+G1124,Egypt,26,Transient,Gold,2022-02-19
+G1125,Egypt,36,Transient,Standard,2022-03-12
+G1126,Europe,26,Corporate,Standard,2023-02-07
+G1127,Egypt,40,Transient,Gold,2022-08-17
+G1128,Asia,39,Corporate,Standard,2024-06-27
+G1129,Other Arab,33,Transient,Silver,2021-04-15
+G1130,Europe,30,Transient,Silver,2023-09-27
+G1131,Europe,36,Transient,Gold,2023-05-22
+G1132,Asia,47,Corporate,Silver,2024-05-13
+G1133,Other,24,Transient,Silver,2021-12-24
+G1134,Other Arab,30,Transient,Silver,2022-05-13
+G1135,Other,26,Transient,gold,2022-10-30
+G1136,Other Arab,32,Transient,Standard,2021-01-12
+G1137,Asia,18,Transient,Silver,2024-10-10
+G1138,Egypt,51,Corporate,Standard,2023-06-26
+G1139,Asia,18,Transient,Standard,2021-09-30
+G1140,Europe,25,Transient,Standard,2021-06-03
+G1141,Europe,39,Corporate,Standard,2021-08-13
+G1142,Other Arab,27,Transient,Silver,2023-08-27
+G1143,Asia,28,Transient,Standard,2021-02-24
+G1144,Other Arab,18,Transient,Standard,2022-06-23
+G1145,Egypt,26,Transient,Silver,2024-06-29
+G1146,Egypt,25,Corporate,Standard,2021-01-27
+G1147,Egypt,44,Transient,Silver,2022-10-04
+G1148,Europe,42,Corporate,Gold,2022-08-15
+G1149,Egypt,26,Transient,Standard,2022-01-13
+G1150,Europe,18,Transient,Standard,2022-12-28
+G0649,Europe,29,Corporate,Standard,2022-05-01
+G0256,Asia,21,Transient,Standard,2021-08-05
+G0437,Egypt,32,Transient,Silver,2021-02-06
+G0638,Europe,31,Transient,Silver,2022-07-31
