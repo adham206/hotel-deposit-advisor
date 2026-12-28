@@ -66,6 +66,9 @@ charts to `figures/` and the model to `gui/models/deposit_model.joblib`; re-run 
 | File | What it is |
 |---|---|
 | `hotel_deposit.ipynb` | The full analysis: cleaning, hunches, models, deposit policy, booking groups, extra checks |
+| `docs/report.pdf` | The written report |
+| `docs/slides.pdf` | The presentation |
+| `docs/analytic_plan.pdf` | The one-page analytic plan |
 | `gui/` | The deposit advisor app, its start file and the saved model |
 | `data/` | Raw files, plus `bookings_clean.csv` and `prep_log.csv` written by the notebook |
 | `figures/` | Charts written by the notebook |
